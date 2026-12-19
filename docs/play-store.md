@@ -10,7 +10,7 @@ The listing text and images are in `fastlane/metadata/android/en-US/`.
 
 | Field | Value |
 |---|---|
-| App name | GhstMail: email aliases |
+| App name | GhstMail |
 | Package | `space.ghstmail.android` (cannot change after the first upload) |
 | App or game | App |
 | Category | Productivity |
